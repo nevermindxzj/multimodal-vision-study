@@ -4,6 +4,7 @@
 import csv
 # Pillow 安装时叫 Pillow，导入时叫 PIL；Image 用于读取图片，异常类型用于识别失败的处理。
 from PIL import Image,UnidentifiedImageError   #PIL是处理图片的 Python 库
+from pathlib import Path
 # Path 将文件路径包装成对象，方便检查文件、遍历目录和获取文件名。from pathlib import Path  #表示从 Python 自带的 pathlib 模块中导入 Path
 # 查找当前目录中后缀符合要求的文件，返回 Path 对象列表；不进入子文件夹。
 def find_images(folder_path):

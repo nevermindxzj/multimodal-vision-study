@@ -49,7 +49,7 @@ first_timestamp = None
 previous_timestamp = None
 records = []
 
-for index, frame in enumerate(frames):#enumerate()：同时取得编号和元素 frames([:5]):前五帧
+for index, frame in enumerate(frames):#enumerate()：同时取得编号和元素 ，frames([:5]):前五帧
 
 
     if "best_effort_timestamp_time" not in frame:
