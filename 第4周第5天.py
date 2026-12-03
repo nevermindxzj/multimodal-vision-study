@@ -33,8 +33,8 @@ def measure_mask(mask):
 
 def main():
     project = Path(__file__).resolve().parent
-    source = project/"第四周第四天输出"
-    output = project/"第四周第五天输出"
+    source = project/"第4周第4天输出"
+    output = project/"第4周第5天输出"
     output.mkdir(exist_ok=True)
 
     with (source/"tracking_records.csv").open(encoding="utf-8-sig", newline="") as f:

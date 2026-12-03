@@ -10,7 +10,7 @@ from torchvision.models.detection import (
     MaskRCNN_ResNet50_FPN_Weights,
 )
 
-from 第四周第三天 import calculate_iou
+from 第4周第3天 import calculate_iou
 
 
 def choose_target(prediction, target_id, previous_box):
@@ -49,7 +49,7 @@ def choose_target(prediction, target_id, previous_box):
 def main():
     base_dir = Path(__file__).resolve().parent
     video_path = base_dir / "练习视频"/"subject.mp4"
-    output_dir = base_dir / "第四周第四天输出"
+    output_dir = base_dir / "第4周第4天输出"
     output_dir.mkdir(parents=True, exist_ok=True)
 
     target_name = "person"

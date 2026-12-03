@@ -1,5 +1,5 @@
 import numpy as np
-from 第四周第六天 import project_point
+from 第4周第6天 import project_point
 
 def triangulate_point(u_left, v_left, u_right, v_right, baseline, fx, fy, p_x, p_y):
     disparity = u_left - u_right
